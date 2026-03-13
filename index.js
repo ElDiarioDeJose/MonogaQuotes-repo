@@ -222,7 +222,7 @@ async function generateImage(message, commandColor, sections, textColor) {
             sizeJp = fontSizeJp - baseJpLength;
             console.log(fontSizeJp + " - " + baseJpLength + " = " + sizeJp);
         }
-        ctx.font = sizeJp + 'px Yu Gothic';
+        ctx.font = sizeJp + 'px Zen Old Mincho';
 
         // JP: por debajo del centro del bloque
         const jpY = blockCenterY + pairGap / 2;
