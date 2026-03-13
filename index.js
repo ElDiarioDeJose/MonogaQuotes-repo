@@ -1,10 +1,13 @@
 require('dotenv').config();
 const { EmbedBuilder, AttachmentBuilder, Client, GatewayIntentBits, Emoji } = require('discord.js');
-const { createCanvas } = require('@napi-rs/canvas');
-const { registerFont } = require('canvas');
+const { createCanvas, GlobalFonts } = require('@napi-rs/canvas');
 const hepburn = require('hepburn');
-registerFont('./fonts/Felipa/Felipa-Regular.ttf', { family: 'Felipa' });
-registerFont('./fonts/Zen_Old_Mincho/ZenOldMincho-Regular.ttf', { family: 'Zen Old Mincho' });
+GlobalFonts.registerFromPath('./fonts/Felipa/Felipa-Regular.ttf', 'Felipa');
+GlobalFonts.registerFromPath('./fonts/Zen_Old_Mincho/ZenOldMincho-Regular.ttf', 'Zen Old Mincho');
+GlobalFonts.registerFromPath('./fonts/times.ttf', 'Times New Roman');
+GlobalFonts.registerFromPath('./fonts/timesi.ttf', 'Times New Roman');
+GlobalFonts.registerFromPath('./fonts/timesbd.ttf', 'Times New Roman');
+GlobalFonts.registerFromPath('./fonts/timesbi.ttf', 'Times New Roman');
 
 const ownerId = "1076517073963991140";
 
