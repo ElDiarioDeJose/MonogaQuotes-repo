@@ -342,4 +342,10 @@ async function translateContent(contentEdited) {
     }
 }
 
+const express = require('express');
+const app = express();
+
+app.get('/', (req, res) => res.send('Bot OK'));
+app.listen(3000, () => console.log('🌐 Web activa en puerto 3000'));
+
 client.login(process.env.TOKEN);
